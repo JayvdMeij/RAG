@@ -1,0 +1,4 @@
+anthropic==2.18.0
+chromadb==1.5.9
+pypdf==7.3.1
+sentence-transformers==6.3.0
